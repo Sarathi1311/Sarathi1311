@@ -52,20 +52,20 @@ Chrome DevTools
 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight">
+<img src="https://github-readme-stats.vercel.app/api?username=Sarathi1311&show_icons=true&theme=tokyonight">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarathi1311&layout=compact&theme=tokyonight">
 </p>
 
 🔥 Streak Stats
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true">
+<img src="https://streak-stats.demolab.com?user=Sarathi1311&theme=tokyonight&hide_border=true">
 </p>
 
 👀 Profile Views
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=blue&style=flat" alt="views"/>
+<img src="https://komarev.com/ghpvc/?username=Sarathi1311&label=Profile%20views&color=blue&style=flat" alt="views"/>
 </p>
 
 ✨ Quote
